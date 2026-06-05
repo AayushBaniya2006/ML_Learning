@@ -10,3 +10,11 @@ __pycache__/
 .env
 *.log
 .venv/
+
+# Python virtual environments
+selfCourse/helloworld/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
